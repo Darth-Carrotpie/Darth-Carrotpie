@@ -70,19 +70,19 @@
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Saturday, November 14th, 2026, 2:13:31 AM
+Last Updated: Saturday, November 21st, 2026, 2:13:57 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/cardigan](https://github.com/Darth-Carrotpie/cardigan)<br>
-2. ⭐ Starred [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)<br>
-3. ⭐ Starred [LilMGenius/paperthin](https://github.com/LilMGenius/paperthin)<br>
-4. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/RootNotes](https://github.com/Darth-Carrotpie/RootNotes)<br>
-5. ⭐ Starred [pbakaus/impeccable](https://github.com/pbakaus/impeccable)<br>
-6. ⭐ Starred [plugin87/ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills)<br>
-7. ⭐ Starred [morluto/rea](https://github.com/morluto/rea)<br>
+1. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/ProxyCore](https://github.com/Darth-Carrotpie/ProxyCore)<br>
+2. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/ProxyCore](https://github.com/Darth-Carrotpie/ProxyCore)<br>
+3. ⭐ Starred [Besty0728/Unity-Skills](https://github.com/Besty0728/Unity-Skills)<br>
+4. ⭐ Starred [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP)<br>
+5. ⭐ Starred [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)<br>
+6. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/karpathy-llm-wiki](https://github.com/Darth-Carrotpie/karpathy-llm-wiki)<br>
+7. ⭐ Starred [modu-ai/moai-adk](https://github.com/modu-ai/moai-adk)<br>
 8. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/karpathy-llm-wiki](https://github.com/Darth-Carrotpie/karpathy-llm-wiki)<br>
-9. ⭐ Starred [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma)<br>
+9. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/cardigan](https://github.com/Darth-Carrotpie/cardigan)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </details>
