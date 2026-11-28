@@ -70,19 +70,19 @@
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Saturday, November 21st, 2026, 2:13:57 AM
+Last Updated: Saturday, November 28th, 2026, 2:13:07 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/ProxyCore](https://github.com/Darth-Carrotpie/ProxyCore)<br>
-2. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/ProxyCore](https://github.com/Darth-Carrotpie/ProxyCore)<br>
-3. ⭐ Starred [Besty0728/Unity-Skills](https://github.com/Besty0728/Unity-Skills)<br>
-4. ⭐ Starred [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP)<br>
-5. ⭐ Starred [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)<br>
-6. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/karpathy-llm-wiki](https://github.com/Darth-Carrotpie/karpathy-llm-wiki)<br>
-7. ⭐ Starred [modu-ai/moai-adk](https://github.com/modu-ai/moai-adk)<br>
-8. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/karpathy-llm-wiki](https://github.com/Darth-Carrotpie/karpathy-llm-wiki)<br>
-9. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/cardigan](https://github.com/Darth-Carrotpie/cardigan)<br>
+1. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/karpathy-llm-wiki](https://github.com/Darth-Carrotpie/karpathy-llm-wiki)<br>
+2. ⭐ Starred [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>
+3. ⭐ Starred [howdymary/hermes-agent-metaharness](https://github.com/howdymary/hermes-agent-metaharness)<br>
+4. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/ProxyCore](https://github.com/Darth-Carrotpie/ProxyCore)<br>
+5. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/ProxyCore](https://github.com/Darth-Carrotpie/ProxyCore)<br>
+6. ⭐ Starred [Besty0728/Unity-Skills](https://github.com/Besty0728/Unity-Skills)<br>
+7. ⭐ Starred [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP)<br>
+8. ⭐ Starred [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)<br>
+9. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/karpathy-llm-wiki](https://github.com/Darth-Carrotpie/karpathy-llm-wiki)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </details>
