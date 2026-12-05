@@ -70,19 +70,19 @@
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Saturday, November 28th, 2026, 2:13:07 AM
+Last Updated: Saturday, December 5th, 2026, 2:13:19 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/karpathy-llm-wiki](https://github.com/Darth-Carrotpie/karpathy-llm-wiki)<br>
-2. ⭐ Starred [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>
-3. ⭐ Starred [howdymary/hermes-agent-metaharness](https://github.com/howdymary/hermes-agent-metaharness)<br>
-4. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/ProxyCore](https://github.com/Darth-Carrotpie/ProxyCore)<br>
-5. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/ProxyCore](https://github.com/Darth-Carrotpie/ProxyCore)<br>
-6. ⭐ Starred [Besty0728/Unity-Skills](https://github.com/Besty0728/Unity-Skills)<br>
-7. ⭐ Starred [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP)<br>
-8. ⭐ Starred [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)<br>
-9. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/karpathy-llm-wiki](https://github.com/Darth-Carrotpie/karpathy-llm-wiki)<br>
+1. ⭐ Starred [basher83/lunar-claude](https://github.com/basher83/lunar-claude)<br>
+2. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/deep-sleep](https://github.com/Darth-Carrotpie/deep-sleep)<br>
+3. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/karpathy-llm-wiki](https://github.com/Darth-Carrotpie/karpathy-llm-wiki)<br>
+4. ⭐ Starred [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>
+5. ⭐ Starred [howdymary/hermes-agent-metaharness](https://github.com/howdymary/hermes-agent-metaharness)<br>
+6. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/ProxyCore](https://github.com/Darth-Carrotpie/ProxyCore)<br>
+7. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/ProxyCore](https://github.com/Darth-Carrotpie/ProxyCore)<br>
+8. ⭐ Starred [Besty0728/Unity-Skills](https://github.com/Besty0728/Unity-Skills)<br>
+9. ⭐ Starred [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </details>
