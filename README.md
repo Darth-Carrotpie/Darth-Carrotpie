@@ -1,103 +1,15 @@
-# Hi there, I'm Danielius Vargonas - aka [Darth CarrotPie][youtube] 👋 
+# Danielius Vargonas · Darth-Carrotpie
 
-[![Website](https://img.shields.io/website?label=vargonas.com&style=for-the-badge&url=https%3A%2F%2Fvargonas.com)](https://vargonas.com)
-[![Twitter Follow](https://img.shields.io/twitter/follow/DarthCarrotpie?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/intent/follow?original_referer=https%3A%2F%2Fgithub.com%2FDarthCarrotpie&screen_name=DarthCarrotpie)
+I build developer tools and agent skills for writing and maintaining project knowledge. My background is in cybersecurity and game development.
 
-<!-- cron job for this action executes once per week every saturday https://crontab.guru/#0_0_*_*_6 -->
+[Try the Lithuanian language skill](https://github.com/Darth-Carrotpie/language-skill-LT#install-from-github) · [Explore my portfolio](https://vargonas.com) · [Contact me on LinkedIn](https://www.linkedin.com/in/danieliusvargonas/)
 
-## I'm a Developer and Cyber Security Professional!
+## Selected work
 
-- 🌱 I love learning everything 🤣
-- 👯 I’m looking to collaborate on inter-disciplinary products
-- 🥅 2025 Goals: Release a Cyber Security PC game
-- ⚡ Fun facts: I love games, including ttRPG and boardgames, play piano and train Aikido
+- **[Lithuanian language skill](https://github.com/Darth-Carrotpie/language-skill-LT)** helps you write, translate and review Lithuanian in Codex or Claude Code, from choosing the right word ending to adapting a message for its audience.
+- **[Deep Sleep](https://github.com/Darth-Carrotpie/deep-sleep)** finds stale instructions and broken references in project wikis and agent memory. You review the proposed edits before it applies them.
+- **[ProxyCore](https://github.com/Darth-Carrotpie/ProxyCore)** lets game systems communicate through typed events. It includes a companion skill that teaches coding agents how to use the package.
+- **[ImageIndexer](https://github.com/Darth-Carrotpie/ImageIndexer)** lets you search the Indexed Icon Pack by description or visual properties and copy the image you choose into a project.
+- **[Podium](https://github.com/Darth-Carrotpie/podium)** helps you turn an idea into a talk or slide deck, starting with who’s listening and what you want them to take away.
 
-
-### Connect with me:
-
-[![website](./img/globe-light.svg)](https://vargonas.com#gh-light-mode-only)
-[![website](./img/globe-dark.svg)](https://vargonas.com#gh-dark-mode-only)
-&nbsp;&nbsp;
-[![website](./img/twitter-light.svg)](https://twitter.com/DarthCarrotpie#gh-light-mode-only)
-[![website](./img/twitter-dark.svg)](https://twitter.com/DarthCarrotpie#gh-dark-mode-only)
-&nbsp;&nbsp;
-[![website](./img/linkedin-light.svg)](https://linkedin.com/in/danieliusvargonas#gh-light-mode-only)
-[![website](./img/linkedin-dark.svg)](https://linkedin.com/in/danieliusvargonas#gh-dark-mode-only)
-&nbsp;&nbsp;
-[![website](./img/instagram-light.svg)](https://instagram.com/carrotpye#gh-light-mode-only)
-[![website](./img/instagram-dark.svg)](https://instagram.com/carrotpye#gh-dark-mode-only)
-
-### Languages and Tools:
-[<img align="left" alt="Kibana" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/archlinux.svg" style="padding-right:10px;" />](https://blackarch.org/)
-[<img align="left" alt="Arch" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/kibana.svg" style="padding-right:10px;" />](https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/kibana.svg)
-<img align="left" alt="Visual Studio Code" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" style="padding-right:10px;" />
-
-[<img align="left" alt="Unity" width="26px" src="./img/unity-light.svg" style="padding-right:10px;" />](https://www.airconsole.com/play/battle-games/sheepdom#gh-dark-mode-only)
-[<img align="left" alt="Unity" width="26px" src="./img/unity-dark.svg" style="padding-right:10px;" />](https://www.airconsole.com/play/battle-games/sheepdom#gh-light-mode-only)
-<img align="left" alt="C-Sharp" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" style="padding-right:10px;" />
-<img align="left" alt="Flutter" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" style="padding-right:10px;" />
-<img align="left" alt="Docker" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" style="padding-right:10px;" />
-<img align="left" alt="Dart" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" style="padding-right:10px;" />
-<img align="left" alt="React" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" style="padding-right:10px;" />
-<img align="left" alt="Node.js" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" style="padding-right:10px;" />
-<img align="left" alt="Git" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" style="padding-right:10px;" />
-[<img align="left" alt="GitHub" width="26px" src="https://user-images.githubusercontent.com/3369400/139447912-e0f43f33-6d9f-45f8-be46-2df5bbc91289.png" style="padding-right:10px;" />](https://www.github.com#gh-dark-mode-only)
-[<img align="left" alt="GitHub" width="26px" src="https://user-images.githubusercontent.com/3369400/139448065-39a229ba-4b06-434b-bc67-616e2ed80c8f.png" style="padding-right:10px;" />](https://www.github.com#gh-light-mode-only)
-<img align="left" alt="Python" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="padding-right:10px;" />
-[<img align="left" alt="Pytorch" width="26px" src="./img/pytorch.svg" style="padding-right:10px;" />](https://pytorch.org#gh-dark-mode-only)
-[<img align="left" alt="Jupyter" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" style="padding-right:10px;" />](https://www.kaggle.com/danieliusv/code)
-[<img align="left" alt="Pandas" width="26px" src="./img/pandas-light.svg" style="padding-right:10px;" />](https://www.kaggle.com/danieliusv/code#gh-dark-mode-only)
-[<img align="left" alt="Pandas" width="26px" src="./img/pandas-dark.svg" style="padding-right:10px;" />](https://www.kaggle.com/danieliusv/code#gh-light-mode-only)
-[<img align="left" alt="Pandas" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/pytorch.svg" style="padding-right:10px;" />](https://www.kaggle.com/danieliusv/code#gh-light-mode-only)
-<br />
-<br />
-
----
-
-### 📕 Latest Blog Posts
-
-<!-- BLOG-POST-LIST:START -->
-- [Dialogue-based voice interaction system design for a gamified VR experience](https://www.vargonas.com/#/latestPostPage1)
-- [Matchmaking Problem in Hardcore Games. Case Study: EFT](https://www.vargonas.com/#/latestPostPage2)
-- [Automated Dataset Generator for Image Segmentation](https://www.vargonas.com/#/latestPostPage3)
-<!-- BLOG-POST-LIST:END -->
-
-➡️ [more blog posts...](https://vargonas.com)
-
----
-
-<details>
-  <summary>:zap: Recent GitHub Activity</summary>
-
-<!--RECENT_ACTIVITY:last_update-->
-Last Updated: Saturday, December 5th, 2026, 2:13:19 AM
-<!--RECENT_ACTIVITY:last_update_end-->
-
-<!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [basher83/lunar-claude](https://github.com/basher83/lunar-claude)<br>
-2. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/deep-sleep](https://github.com/Darth-Carrotpie/deep-sleep)<br>
-3. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/karpathy-llm-wiki](https://github.com/Darth-Carrotpie/karpathy-llm-wiki)<br>
-4. ⭐ Starred [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>
-5. ⭐ Starred [howdymary/hermes-agent-metaharness](https://github.com/howdymary/hermes-agent-metaharness)<br>
-6. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/ProxyCore](https://github.com/Darth-Carrotpie/ProxyCore)<br>
-7. ⬆️ Pushed undefined commit(s) to [Darth-Carrotpie/ProxyCore](https://github.com/Darth-Carrotpie/ProxyCore)<br>
-8. ⭐ Starred [Besty0728/Unity-Skills](https://github.com/Besty0728/Unity-Skills)<br>
-9. ⭐ Starred [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP)<br>
-<!--RECENT_ACTIVITY:end-->
-
-</details>
-
-<details>
-  <summary>:zap: GitHub Stats</summary>
-
-  <img align="left" alt="CarrotPie's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Darth-Carrotpie&show_icons=true&hide_border=false&title_color=ff652f&icon_color=FFE400&bg_color=09131B&text_color=ffffff&border_color=0c1a25" />
-
-</details>
-
-[website]: https://brilliantn.com
-[blog]: http://vargonas.com
-[twitter]: https://twitter.com/DarthCarrotpie
-[youtube]: https://www.youtube.com/user/ashpats2
-[instagram]: https://www.instagram.com/carrotpye/
-[linkedin]: https://www.linkedin.com/in/danieliusvargonas/
-[sheepdom]: https://www.airconsole.com/play/battle-games/sheepdom
+You can also explore [my games](https://vargonas.com/#games), [research](https://vargonas.com/#research) and [course on working with AI agents](https://vargonas.com/#learn). Away from the keyboard, I play piano and tabletop RPGs.
